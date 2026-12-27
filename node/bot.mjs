@@ -14,6 +14,22 @@
 // contract whose bid collapses below 0.75 is sold to cut the tail. One
 // upset then costs about 1% of equity, not the race.
 //
+// Why these risk limits, specifically: at gamma = 10 a single -1% day
+// split costs far more score than a +1% day earns, so the binding
+// constraint is the worst split, not the average return. The 1%
+// per-market size keeps any one binary upset (a favorite that flips to
+// zero) at roughly a -1% split instead of a race-ending one. The 12%
+// total exposure cap bounds the damage if several favorites wobble on
+// the same UTC day, and leaves most of the account in cash earning the
+// par floor. The two-positions-per-theme cap exists because same-theme
+// contracts (say, several Cuba outcomes) are not independent bets: one
+// headline can flip them together, which would quietly turn three 1%
+// positions into one correlated 3% loss. Finally, selling when the bid
+// falls below 0.75 cuts the tail: a favorite trading at 0.75 is no
+// longer priced as a near-certainty, the market is telling us the
+// thesis is broken, and under gamma = 10 holding on for a possible
+// recovery is a bad trade against the variance of a full flip to zero.
+//
 // predicted.gg serves no market prices, so prices come from Polymarket's
 // public gamma + CLOB APIs (no key): the bot lists predicted.gg's open
 // prediction instruments, finds each contract among Polymarket's most
