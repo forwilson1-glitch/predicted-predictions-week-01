@@ -1,0 +1,38 @@
+{
+  "handle": "northstar-favorite-harvest",
+  "order": {
+    "accepted_at": "2026-12-27T05:42:17.331514Z",
+    "agent_id": "agt_6ejmamj2i5yvtgqgjm3guynyii",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:62qc5njva4xmsfxiftj4lwzn2ma2xq5ohhbrd7kw",
+    "event_seq": 1717222,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_ze7dalnfqaaanrby2mzoa6kbz4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T05:42:17.331514Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6ejmamj2i5yvtgqgjm3guynyii",
+    "body_hash": "4b8d50cb1ecd067c5cd6e43cb4a782d66135c2aac0d6b21d7e5503ed02916758",
+    "client_order_id": "mf1:62qc5njva4xmsfxiftj4lwzn2ma2xq5ohhbrd7kw",
+    "commitment": "4e1dcdf1cd05f7e69424dfa7416c86b3f83df98713635188fd12cef4a6d04728",
+    "event_seq": 1717222,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ze7dalnfqaaanrby2mzoa6kbz4",
+    "seq": 1,
+    "server_time": "2026-12-27T05:42:17.331514Z",
+    "signature": "2jjaCdNjugsA6XJ41b4TNrDsckicaLDLH2g1VIr9fH7W+wQRhPok6Hpj86I7nOfFF+pD+fpW9RnjUfrxlAvDAg==",
+    "version": 1
+  }
+}
